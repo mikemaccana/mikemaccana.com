@@ -6,6 +6,8 @@
   --display: var(--font-display), "Instrument Serif", Georgia, serif;
   --serif: var(--font-body), "Source Serif 4", Georgia, serif;
   --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --gradient: linear-gradient(155deg, #070807 0%, #070807 50%, #0C241C 78%, #0F3B2E 112%);
+  --bottom-color: #0F3B2E;
 }
 
 * {
@@ -13,20 +15,33 @@
 }
 
 html {
-  background: var(--bg);
+  background: var(--bottom-color);
   color: var(--fg);
 }
 
 body {
   margin: 0;
-  background-color: var(--bg);
-  background-image: linear-gradient(155deg, #070807 0%, #070807 50%, #0C241C 78%, #0F3B2E 112%);
+  background: var(--gradient);
   background-attachment: fixed;
   color: var(--fg);
   font-family: var(--serif);
   font-size: 1.0625rem;
   line-height: 1.65;
   text-rendering: optimizeLegibility;
+  min-height: 100dvh;
+}
+
+/* Fixed bottom strip so Safari overscroll / toolbar area matches the gradient end */
+body::after {
+  content: "";
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: max(12px, env(safe-area-inset-bottom));
+  background: var(--bottom-color);
+  pointer-events: none;
+  z-index: -1;
 }
 
 a {
