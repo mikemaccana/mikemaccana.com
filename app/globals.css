@@ -7,8 +7,6 @@
   --serif: var(--font-body), "Source Serif 4", Georgia, serif;
   --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
   --gradient: linear-gradient(155deg, #070807 0%, #070807 50%, #0C241C 78%, #0F3B2E 112%);
-  --top-color: #070807;
-  --bottom-color: #0F3B2E;
 }
 
 * {
@@ -16,7 +14,7 @@
 }
 
 html {
-  background: var(--bottom-color);
+  background: #070807;
   color: var(--fg);
 }
 
@@ -24,37 +22,13 @@ body {
   margin: 0;
   background: var(--gradient);
   background-attachment: fixed;
+  background-color: #070807;
   color: var(--fg);
   font-family: var(--serif);
   font-size: 1.0625rem;
   line-height: 1.65;
   text-rendering: optimizeLegibility;
   min-height: 100dvh;
-}
-
-/* Fixed edge strips — taller and slightly offset so Safari samples them for chrome tinting */
-body::before {
-  content: "";
-  position: fixed;
-  left: 0;
-  right: 0;
-  top: -20px;
-  height: max(48px, calc(env(safe-area-inset-top) + 24px));
-  background: var(--top-color);
-  pointer-events: none;
-  z-index: 10;
-}
-
-body::after {
-  content: "";
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: -20px;
-  height: max(48px, calc(env(safe-area-inset-bottom) + 24px));
-  background: var(--bottom-color);
-  pointer-events: none;
-  z-index: 10;
 }
 
 a {
@@ -75,8 +49,6 @@ a:hover {
   flex-direction: column;
   margin: 0 auto;
   padding: max(1.35rem, env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) max(1.35rem, env(safe-area-inset-bottom)) max(1.25rem, env(safe-area-inset-left));
-  position: relative;
-  z-index: 1;
 }
 
 .wrap > main {
