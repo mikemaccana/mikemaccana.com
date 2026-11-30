@@ -7,6 +7,7 @@
   --serif: var(--font-body), "Source Serif 4", Georgia, serif;
   --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
   --gradient: linear-gradient(155deg, #070807 0%, #070807 50%, #0C241C 78%, #0F3B2E 112%);
+  --bottom-color: #0F3B2E;
 }
 
 * {
@@ -14,7 +15,7 @@
 }
 
 html {
-  background: #070807;
+  background: var(--bottom-color);
   color: var(--fg);
 }
 
@@ -22,7 +23,7 @@ body {
   margin: 0;
   background: var(--gradient);
   background-attachment: fixed;
-  background-color: #070807;
+  background-color: var(--bottom-color);
   color: var(--fg);
   font-family: var(--serif);
   font-size: 1.0625rem;
