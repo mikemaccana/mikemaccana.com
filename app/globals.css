@@ -16,7 +16,7 @@
 }
 
 html {
-  background: var(--top-color);
+  background: var(--bottom-color);
   color: var(--fg);
 }
 
@@ -32,17 +32,17 @@ body {
   min-height: 100dvh;
 }
 
-/* Fixed edge strips so Safari samples the correct colors for status bar (top) and toolbar/overscroll (bottom) */
+/* Fixed edge strips so Safari samples correct colors for chrome */
 body::before {
   content: "";
   position: fixed;
   left: 0;
   right: 0;
   top: 0;
-  height: max(12px, env(safe-area-inset-top));
+  height: max(24px, env(safe-area-inset-top));
   background: var(--top-color);
   pointer-events: none;
-  z-index: -1;
+  z-index: 0;
 }
 
 body::after {
@@ -51,10 +51,10 @@ body::after {
   left: 0;
   right: 0;
   bottom: 0;
-  height: max(12px, env(safe-area-inset-bottom));
+  height: max(24px, env(safe-area-inset-bottom));
   background: var(--bottom-color);
   pointer-events: none;
-  z-index: -1;
+  z-index: 0;
 }
 
 a {
@@ -75,6 +75,8 @@ a:hover {
   flex-direction: column;
   margin: 0 auto;
   padding: max(1.35rem, env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) max(1.35rem, env(safe-area-inset-bottom)) max(1.25rem, env(safe-area-inset-left));
+  position: relative;
+  z-index: 1;
 }
 
 .wrap > main {
