@@ -33,28 +33,15 @@ body {
   min-height: 100dvh;
 }
 
-/* Fixed top strip for status bar sampling — keeps Dynamic Island area black */
+/* Minimal fixed top strip for status bar sampling */
 body::before {
   content: "";
   position: fixed;
   left: 0;
   right: 0;
   top: 0;
-  height: max(24px, env(safe-area-inset-top));
+  height: env(safe-area-inset-top, 0px);
   background: var(--top-color);
-  pointer-events: none;
-  z-index: 0;
-}
-
-/* Thin fixed bottom strip for home indicator / toolbar sampling */
-body::after {
-  content: "";
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: max(env(safe-area-inset-bottom, 0px), 34px);
-  background: var(--bottom-color);
   pointer-events: none;
   z-index: 0;
 }
