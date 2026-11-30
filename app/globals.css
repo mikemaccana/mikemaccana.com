@@ -46,7 +46,7 @@ a:hover {
   display: flex;
   flex-direction: column;
   margin: 0 auto;
-  padding: 1.35rem 1.25rem;
+  padding: max(1.35rem, env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right)) max(1.35rem, env(safe-area-inset-bottom)) max(1.25rem, env(safe-area-inset-left));
 }
 
 .wrap > main {
