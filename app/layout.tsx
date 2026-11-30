@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { Cinzel, JetBrains_Mono, Source_Serif_4 } from "next/font/google";
+import { Instrument_Serif, JetBrains_Mono, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import { Footer, Nav } from "./nav";
 import { JsonLd, person, website } from "./structured-data";
 
-const display = Cinzel({
+const display = Instrument_Serif({
   subsets: ["latin"],
-  weight: "500",
+  weight: "400",
+  style: ["normal", "italic"],
   variable: "--font-display",
 });
 

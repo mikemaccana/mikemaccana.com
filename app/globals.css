@@ -3,7 +3,7 @@
   --fg: #F3E9D8;
   --muted: #D4CBC0;
   --line: rgba(243, 233, 216, 0.28);
-  --display: var(--font-display), Cinzel, Palatino, Georgia, serif;
+  --display: var(--font-display), "Instrument Serif", Georgia, serif;
   --serif: var(--font-body), "Source Serif 4", Georgia, serif;
   --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
 }
@@ -109,9 +109,9 @@ a:hover {
 h1 {
   font-family: var(--display);
   font-weight: 500;
-  font-size: clamp(2.4rem, 6.4vw, 3.7rem);
-  line-height: 1.05;
-  letter-spacing: 0.02em;
+  font-size: clamp(3.1rem, 9vw, 5.4rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
   margin: 2.75rem 0 1rem;
 }
 
@@ -159,9 +159,9 @@ main > .section:first-child {
 h2 {
   font-family: var(--display);
   font-weight: 500;
-  font-size: 2rem;
-  letter-spacing: 0.015em;
-  line-height: 1.2;
+  font-size: 2.15rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
   margin: 0.3rem 0 1rem;
 }
 
