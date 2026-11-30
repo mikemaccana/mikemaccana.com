@@ -32,17 +32,17 @@ body {
   min-height: 100dvh;
 }
 
-/* Fixed edge strips so Safari samples correct colors for chrome */
+/* Fixed edge strips — taller and slightly offset so Safari samples them for chrome tinting */
 body::before {
   content: "";
   position: fixed;
   left: 0;
   right: 0;
-  top: 0;
-  height: max(24px, env(safe-area-inset-top));
+  top: -20px;
+  height: max(48px, calc(env(safe-area-inset-top) + 24px));
   background: var(--top-color);
   pointer-events: none;
-  z-index: 0;
+  z-index: 10;
 }
 
 body::after {
@@ -50,11 +50,11 @@ body::after {
   position: fixed;
   left: 0;
   right: 0;
-  bottom: 0;
-  height: max(24px, env(safe-area-inset-bottom));
+  bottom: -20px;
+  height: max(48px, calc(env(safe-area-inset-bottom) + 24px));
   background: var(--bottom-color);
   pointer-events: none;
-  z-index: 0;
+  z-index: 10;
 }
 
 a {
