@@ -16,7 +16,7 @@
 }
 
 html {
-  background: var(--top-color);
+  background: var(--bottom-color);
   color: var(--fg);
 }
 
@@ -24,7 +24,7 @@ body {
   margin: 0;
   background: var(--gradient);
   background-attachment: fixed;
-  background-color: var(--top-color);
+  background-color: var(--bottom-color);
   color: var(--fg);
   font-family: var(--serif);
   font-size: 1.0625rem;
@@ -33,7 +33,7 @@ body {
   min-height: 100dvh;
 }
 
-/* Fixed top strip for status bar / Dynamic Island sampling */
+/* Fixed top strip for status bar sampling — keeps Dynamic Island area black */
 body::before {
   content: "";
   position: fixed;
@@ -46,14 +46,14 @@ body::before {
   z-index: 0;
 }
 
-/* Thin fixed bottom strip for home indicator sampling */
+/* Thin fixed bottom strip for home indicator / toolbar sampling */
 body::after {
   content: "";
   position: fixed;
   left: 0;
   right: 0;
   bottom: 0;
-  height: env(safe-area-inset-bottom, 0px);
+  height: max(env(safe-area-inset-bottom, 0px), 34px);
   background: var(--bottom-color);
   pointer-events: none;
   z-index: 0;
