@@ -14,6 +14,7 @@ export const bookId = `${siteUrl}/book#book`;
 const wikidataId = "Q142223677";
 const amazonAuthorUrl = "";
 
+export const hardcoverIsbn = "9798997472214";
 export const isbn = "9798997472207";
 export const bookUrl = "https://solanabook.org";
 export const amazonUrl = "https://www.amazon.com/dp/B0HMJSSB95";

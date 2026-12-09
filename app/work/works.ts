@@ -60,7 +60,7 @@ export const openSource: WorkItem[] = [
     title: "python-docx",
     role: "Creator",
     href: "https://github.com/mikemaccana/python-docx",
-    body: "The Python library for creating, editing, and saving Microsoft Word documents. I [created python-docx in 2009](https://stackoverflow.com/questions/116139/how-can-i-search-a-word-in-a-word-2007-docx-file/1979864#1979864) after needing a native way to read Word documents in Python. It has [~998 million total downloads](https://pepy.tech/projects/python-docx). Microsoft uses it to read Word files in [its own AI tools](https://github.com/microsoft/markitdown/blob/main/packages/markitdown-ocr/pyproject.toml).",
+    body: "The Python library for creating, editing, and saving Microsoft Word documents. I [created python-docx in 2009](https://stackoverflow.com/questions/116139/how-can-i-search-a-word-in-a-word-2007-docx-file/1979864#1979864) after needing a native way to read Word documents in Python. It has [1.2 billion total downloads](https://pepy.tech/projects/python-docx). Microsoft uses it to read Word files in [its own AI tools](https://github.com/microsoft/markitdown/blob/main/packages/markitdown-ocr/pyproject.toml).",
     shots: shots("python-docx", 1, "python-docx"),
   },
 ];
@@ -110,7 +110,7 @@ export const works: WorkItem[] = [
     tags: ["finance", "crypto", "blockchain"],
     href: "https://solana.org/",
     logo: "/logos/solana-foundation.svg",
-    body: "I ran education at the Solana Foundation, where I created a four-day Solana training program taught to hundreds of students from Romania to US Ivy League universities. I co-created and presented the 2024 Developer Bootcamp. I was responsible for the Solana developer courses, the highest-retention content on solana.com, and ran a team of six Superteam contributors who maintained them. I wrote solana-helpers, about 30,000 downloads a week.",
+    body: "I ran education at the Solana Foundation, where I created a four-day Solana training program taught to hundreds of students from Romania to US Ivy League universities. I co-created and presented the 2024 Developer Bootcamp, watched more than 330,000 times on YouTube. I was responsible for the Solana developer courses, the highest-retention content on solana.com, and ran a team of six Superteam contributors who maintained them. I wrote solana-helpers, which still has 35,000 downloads a week.",
     shots: [
       {
         src: "/images/solana-foundation-professional-education-2.png",

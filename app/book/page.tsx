@@ -1,6 +1,14 @@
 import type { Metadata } from "next";
 
-import { amazonUrl, barnesAndNobleUrl, book, bookUrl, isbn, JsonLd } from "../structured-data";
+import {
+  amazonUrl,
+  barnesAndNobleUrl,
+  book,
+  bookUrl,
+  hardcoverIsbn,
+  isbn,
+  JsonLd,
+} from "../structured-data";
 
 const hardcoverUrl = "https://www.amazon.com/dp/B0HTWV6YHP";
 
@@ -46,21 +54,9 @@ export default function BookPage() {
             </p>
             <cite>Alessandro Decina, Solana Core Engineer, Anza</cite>
           </blockquote>
-          <p>
-            <a className="cta" href={hardcoverUrl}>
-              Buy hardcover
-            </a>{" "}
-            <a className="cta" href={amazonUrl}>
-              Buy paperback
-            </a>{" "}
-            <a className="cta" href={barnesAndNobleUrl}>
-              Buy at Barnes &amp; Noble
-            </a>{" "}
-            <a className="cta" href={bookUrl}>
-              Download digital
-            </a>
+          <p className="muted">
+            Hardcover ISBN {hardcoverIsbn}; paperback ISBN {isbn}
           </p>
-          <p className="muted">Paperback ISBN {isbn}</p>
         </div>
       </div>
       <div className="book-spreads">
@@ -77,6 +73,20 @@ export default function BookPage() {
           height={1350}
         />
       </div>
+      <p>
+        <a className="cta" href={hardcoverUrl}>
+          Buy hardcover
+        </a>{" "}
+        <a className="cta" href={amazonUrl}>
+          Buy paperback
+        </a>{" "}
+        <a className="cta" href={barnesAndNobleUrl}>
+          Buy at Barnes &amp; Noble
+        </a>{" "}
+        <a className="cta" href={bookUrl}>
+          Download digital
+        </a>
+      </p>
     </main>
   );
 }
