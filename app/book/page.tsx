@@ -38,8 +38,9 @@ export default function BookPage() {
             Finance Book or just The Solana Book.
           </p>
           <p>
-            It includes ten complete programs, among them fundraisers, prediction markets, exchanges, AMMs, lending
-            platforms, managed funds, options, and perpetual futures.
+            The book shows how real financial products work onchain, from exchanges and lending markets to managed
+            funds and derivatives. Diagrams trace the movement of assets and the changes in state, while ten complete,
+            tested programs show developers how to build them.
           </p>
           <blockquote>
             <p>
@@ -54,9 +55,6 @@ export default function BookPage() {
             </p>
             <cite>Alessandro Decina, Solana Core Engineer, Anza</cite>
           </blockquote>
-          <p className="muted">
-            Hardcover ISBN {hardcoverIsbn}; paperback ISBN {isbn}
-          </p>
         </div>
       </div>
       <div className="book-spreads">
@@ -86,6 +84,11 @@ export default function BookPage() {
         <a className="cta" href={bookUrl}>
           Download digital
         </a>
+      </p>
+      <p className="muted">
+        Hardcover ISBN {hardcoverIsbn}
+        <br />
+        Paperback ISBN {isbn}
       </p>
     </main>
   );
