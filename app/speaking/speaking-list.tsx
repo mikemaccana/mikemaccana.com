@@ -200,7 +200,11 @@ export function SpeakingList() {
 
   return (
     <>
-      <div className="tag-bar" role="group" aria-label="Filter talks and appearances by tag">
+      <div
+        className={selected.length > 0 ? "tag-bar speaking-filter has-selection" : "tag-bar speaking-filter"}
+        role="group"
+        aria-label="Filter talks and appearances by tag"
+      >
         <span className="tag-label">Filter</span>
         {tagOrder.map((tag) => (
           <button

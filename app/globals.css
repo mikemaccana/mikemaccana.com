@@ -493,6 +493,15 @@ a.logo-link:hover {
   color: var(--fg);
 }
 
+.speaking-filter.has-selection .tag-button:not(.is-on) {
+  color: #a49b8f;
+}
+
+.speaking-filter .tag-button.is-on {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
 .tag-clear {
   margin-left: 0.3rem;
   font-family: var(--serif);
