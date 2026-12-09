@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
-const bookUrl = "https://solanabook.org";
+import { amazonUrl, barnesAndNobleUrl, book, bookUrl, isbn, JsonLd } from "../structured-data";
+
 const hardcoverUrl = "https://www.amazon.com/dp/B0HTWV6YHP";
-const paperbackUrl = "https://www.amazon.com/dp/B0HMJSSB95";
 
 export const metadata: Metadata = {
   title: "Book · Mike MacCana",
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 export default function BookPage() {
   return (
     <main>
+      <JsonLd data={book} />
       <p className="kicker page-kicker">Book</p>
       <h1 className="page-title">The Solana Book</h1>
       <div className="book">
@@ -49,13 +50,17 @@ export default function BookPage() {
             <a className="cta" href={hardcoverUrl}>
               Buy hardcover
             </a>{" "}
-            <a className="cta" href={paperbackUrl}>
+            <a className="cta" href={amazonUrl}>
               Buy paperback
+            </a>{" "}
+            <a className="cta" href={barnesAndNobleUrl}>
+              Buy at Barnes &amp; Noble
             </a>{" "}
             <a className="cta" href={bookUrl}>
               Download digital
             </a>
           </p>
+          <p className="muted">Paperback ISBN {isbn}</p>
         </div>
       </div>
       <div className="book-spreads">

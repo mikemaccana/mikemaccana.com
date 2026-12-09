@@ -1,7 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, JetBrains_Mono, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import { Footer, Nav } from "./nav";
+import { JsonLd, person, website } from "./structured-data";
 
 const display = Instrument_Serif({
   subsets: ["latin"],
@@ -41,10 +42,18 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#070807",
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable} ${mono.variable}`}>
       <body>
+        <JsonLd data={{ "@graph": [person, website] }} />
         <div className="wrap">
           <Nav />
           {children}
