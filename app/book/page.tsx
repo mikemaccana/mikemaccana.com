@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 
 const bookUrl = "https://solanabook.org";
-const amazonUrl = "https://www.amazon.com/dp/B0HMJSSB95";
+const hardcoverUrl = "https://www.amazon.com/dp/B0HTWV6YHP";
+const paperbackUrl = "https://www.amazon.com/dp/B0HMJSSB95";
 
 export const metadata: Metadata = {
   title: "Book · Mike MacCana",
@@ -16,11 +17,11 @@ export default function BookPage() {
       <h1 className="page-title">The Solana Book</h1>
       <div className="book">
         <img
-          className="cover"
-          src="/images/book-cover.png"
-          alt="Cover of Building Financial Software on Solana, by Mike MacCana"
-          width={716}
-          height={915}
+          className="cover hardcover"
+          src="/images/book-hardcover.webp"
+          alt="Hardcover of Building Financial Software on Solana, by Mike MacCana"
+          width={580}
+          height={940}
         />
         <div>
           <p>
@@ -33,21 +34,43 @@ export default function BookPage() {
           </p>
           <blockquote>
             <p>
-              &ldquo;If this book had existed sooner, I would have been very early to Solana. It&apos;s still very early.
-              First inning. All financial and AI players need to pick this book up and start building.&rdquo;
+              &ldquo;All financial and superintelligence players need to pick this book up and start building.&rdquo;
             </p>
             <cite>Iqram Magdon-Ismail, cofounder of Venmo</cite>
           </blockquote>
+          <blockquote>
+            <p>
+              &ldquo;A great practical guide for any engineer, even those already familiar with Solana like myself, who
+              wants to learn more about how onchain APIs can be composed to build products.&rdquo;
+            </p>
+            <cite>Alessandro Decina, Solana Core Engineer, Anza</cite>
+          </blockquote>
           <p>
-            <a className="cta" href={amazonUrl}>
-              Buy on Amazon
-            </a>
-            {" "}
+            <a className="cta" href={hardcoverUrl}>
+              Buy hardcover
+            </a>{" "}
+            <a className="cta" href={paperbackUrl}>
+              Buy paperback
+            </a>{" "}
             <a className="cta" href={bookUrl}>
               Download digital
             </a>
           </p>
         </div>
+      </div>
+      <div className="book-spreads">
+        <img
+          src="/images/book-spread-pages-138-139.webp"
+          alt="Pages 138–139, from the order book chapter: how bids and asks sit on either side of the spread, and how the book stores orders so the best price always fills first."
+          width={2000}
+          height={1350}
+        />
+        <img
+          src="/images/book-spread-pages-230-231.webp"
+          alt="Pages 230–231, from the managed fund chapter: Bob invests 480 USDC, the program buys the fund’s stocks at its target weights and mints his shares last, and the manager’s fee arrives as new shares that dilute every holder in proportion."
+          width={2000}
+          height={1350}
+        />
       </div>
     </main>
   );

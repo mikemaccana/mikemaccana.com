@@ -73,7 +73,20 @@ export const works: WorkItem[] = [
     tags: ["finance", "Y Combinator", "crypto", "blockchain", "AI"],
     href: "https://www.quicknode.com/",
     logo: "/logos/quicknode.svg",
-    body: "I create blockchain finance content at Quicknode.",
+    points: [
+      {
+        text: "Created a top 100 Solana X account from scratch (as measured by KingMaker Index).",
+      },
+      {
+        text: "Wrote the definitive reference on a topic, with quotes from industry leaders and organic distribution by Solana Foundation.",
+      },
+      {
+        text: "Reached #3 in Amazon’s Hot New Releases for Financial Engineering with Building Financial Software on Solana.",
+      },
+      {
+        text: "Lead Solana content for Quicknode’s YouTube channel (144K subscribers).",
+      },
+    ],
     shots: [
       {
         src: "/images/quicknode-speaking-1.jpg",
