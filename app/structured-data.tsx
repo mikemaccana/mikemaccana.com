@@ -7,12 +7,15 @@ const siteUrl = "https://mikemaccana.com";
 export const personId = `${siteUrl}/#person`;
 export const bookId = `${siteUrl}/book#book`;
 
-// Fill these in once the profiles exist, then they are added to sameAs:
-// - wikidataId: the Q number of the Wikidata item, for example "Q123456789"
-// - amazonAuthorUrl: the Amazon Author Central page, for example
-//   "https://www.amazon.com/stores/author/B0XXXXXXXX"
+// Both are added to sameAs:
+// - wikidataId: the Q number of the Wikidata item
+// - amazonAuthorUrls: the Amazon author page. The vanity URL set in Author
+//   Central redirects to the store URL, which carries the stable author ID.
 const wikidataId = "Q142223677";
-const amazonAuthorUrl = "";
+const amazonAuthorUrls = [
+  "https://www.amazon.com/author/mikemaccana",
+  "https://www.amazon.com/stores/Mike-MacCana/author/B0HSCZQZ8Y",
+];
 
 export const hardcoverIsbn = "9798997472214";
 export const isbn = "9798997472207";
@@ -27,7 +30,7 @@ const sameAs = [
   "https://github.com/mikemaccana",
   "https://t.me/mikemaccana",
   wikidataId ? `https://www.wikidata.org/wiki/${wikidataId}` : null,
-  amazonAuthorUrl || null,
+  ...amazonAuthorUrls,
 ].filter((url): url is string => Boolean(url));
 
 const quicknode = {
